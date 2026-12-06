@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Langkah</title>
+  <meta name="description" content="One step a day: a 26-week path from Python beginner to interview-ready.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#/today">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 18h4v-4h4v-4h4V6h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">Langkah<small>one step a day</small></span>
+      </a>
+      <a class="nav-link" data-page="today" href="#/today"><span class="ico">◐</span><span>Today</span></a>
+      <a class="nav-link" data-page="journey" href="#/journey"><span class="ico">◇</span><span>Journey</span></a>
+      <a class="nav-link" data-page="review" href="#/review"><span class="ico">↻</span><span>Review</span><em class="nav-badge" id="reviewBadge" hidden></em></a>
+      <a class="nav-link" data-page="journal" href="#/journal"><span class="ico">✎</span><span>Journal</span></a>
+      <a class="nav-link" data-page="start" href="#/start"><span class="ico">?</span><span>Start here</span></a>
+      <a class="nav-link" data-page="settings" href="#/settings"><span class="ico">⚙</span><span>Settings</span></a>
+      <div class="nav-foot" id="pyStatus"><span class="dot"></span><span class="label">Python sleeping</span></div>
+    </nav>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+  <script src="curriculum/roadmap.js"></script>
+  <script src="curriculum/week1.js"></script>
+  <script src="curriculum/week1-labs.js"></script>
+  <script src="curriculum/week2.js"></script>
+  <script src="curriculum/week2-labs.js"></script>
+  <script src="curriculum/week2-labs2.js"></script>
+  <script src="curriculum/week2-labs3.js"></script>
+  <script src="curriculum/week3.js"></script>
+  <script src="js/runner.js"></script>
+  <script src="js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
